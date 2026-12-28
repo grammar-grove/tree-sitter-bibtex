@@ -1,0 +1,62 @@
+==================
+article entry
+==================
+@article{knuth1984,
+  author = {Knuth},
+  title = "Literate Programming",
+  year = 1984
+}
+---
+(document
+  (entry
+    ty: (entry_type)
+    key: (key_brace)
+    field: (field
+      name: (identifier)
+      value: (value
+        (token
+          (brace_word))))
+    field: (field
+      name: (identifier)
+      value: (value
+        (token
+          (quote_word)
+          (quote_word))))
+    field: (field
+      name: (identifier)
+      value: (value
+        (token
+          (number))))))
+
+==================
+string definition
+==================
+@string{jan = {January}}
+---
+(document
+  (string
+    ty: (string_type)
+    name: (identifier)
+    value: (value
+      (token
+        (brace_word)))))
+
+==================
+preamble
+==================
+@preamble{"preamble"}
+---
+(document
+  (preamble
+    ty: (preamble_type)
+    value: (value
+      (token
+        (quote_word)))))
+
+==================
+comment
+==================
+@comment
+---
+(document
+  (comment))

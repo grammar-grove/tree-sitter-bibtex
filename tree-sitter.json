@@ -1,0 +1,28 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "bibtex",
+      "camelcase": "BibTeX",
+      "scope": "source.bibtex",
+      "path": ".",
+      "file-types": ["bib"],
+      "highlights": "queries/highlights.scm",
+      "injection-regex": "^bibtex$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "BibTeX grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Patrick Förster",
+        "email": "patrick.foerster@outlook.de"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/grammar-grove/tree-sitter-bibtex"
+    }
+  }
+}
