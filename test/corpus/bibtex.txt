@@ -29,6 +29,20 @@ article entry
           (number))))))
 
 ==================
+parenthesized entries without fields
+==================
+@misc(key)
+@misc(other,)
+---
+(document
+  (entry
+    ty: (entry_type)
+    key: (key_paren))
+  (entry
+    ty: (entry_type)
+    key: (key_paren)))
+
+==================
 string definition
 ==================
 @string{jan = {January}}

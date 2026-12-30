@@ -393,7 +393,7 @@
     },
     "key_paren": {
       "type": "PATTERN",
-      "value": "[^,\\s\\t\\n]*"
+      "value": "[^,\\s\\t\\n)]*"
     },
     "field": {
       "type": "SEQ",

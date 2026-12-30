@@ -710,6 +710,7 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       if (lookahead != 0 &&
           (lookahead < '\t' || '\r' < lookahead) &&
           lookahead != ' ' &&
+          lookahead != ')' &&
           lookahead != ',') ADVANCE(37);
       END_STATE();
     case 38:
