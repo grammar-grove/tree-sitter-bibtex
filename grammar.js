@@ -68,7 +68,7 @@ module.exports = grammar({
 
     key_brace: ($) => /[^,\s\t\n\}]*/, // "braces key" / can be empty (will not throw error) but cannot be referenced this way
 
-    key_paren: ($) => /[^,\s\t\n]*/, // "parentheses key" // the ) is actually allowed
+    key_paren: ($) => /[^,\s\t\n)]*/, // leave the closing delimiter for the entry
 
     field: ($) => seq(field("name", $.identifier), "=", field("value", $.value)),
 
